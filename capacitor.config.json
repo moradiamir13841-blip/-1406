@@ -1,0 +1,9 @@
+{
+  "appId": "com.izerox.taghvim1406",
+  "appName": "تقویم ۱۴۰۶",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
